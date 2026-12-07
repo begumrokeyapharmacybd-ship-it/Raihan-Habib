@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Raihan Habib",
+    "slug": "raihan-habib-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "android": { "package": "com.raihanhabib.app" },
+    "ios": { "bundleIdentifier": "com.raihanhabib.app", "supportsTablet": true },
+    "web": { "bundler": "metro" }
+  }
+}
